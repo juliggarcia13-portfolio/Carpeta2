@@ -1,0 +1,381 @@
+body {
+  margin: 0;
+  padding-top:90px;
+  background-color: #FCFDF7;
+  font-family: 'Shadows Into Light Two', cursive;
+}
+
+header{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #FCFDF7;
+  border-bottom: 3px solid black;
+  padding: 25px 0;
+  z-index: 1000; /* para que quede por encima */
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 150px; 
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: black;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+
+.about-board{
+  position: relative;
+  width: min(1100px, 92vw);
+  height: min(700px, 75vh);
+  margin: 40px auto;
+}
+
+.center-photo{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width: 360px;           /* ajustá */
+  height: auto;
+  border-radius: 2px;
+}
+
+.note{
+  position:absolute;
+  font-size: 20px;
+  line-height: 1.2;
+  color:#000;
+  margin:0;
+  white-space: nowrap;     /* sacalo si querés que corte líneas */
+}
+
+
+
+/* Subrayado simple en una palabra */
+.u{
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+/* Posiciones de textos (tocá estos valores) */
+.note-top{ left:50%; top:40px; transform:translateX(-50%); }
+.note-right-top{ right:10px; top:120px; }
+.note-left{ left:20px; top:100px; }
+.note-right-bottom{ right:180px; bottom:160px; }
+.note-left-bottom{ left:10px; bottom:100px; }
+.note-bottom-center{ left:50%; bottom:30px; transform:translateX(-50%); }
+
+/* Flechas */
+.arrow{
+  position:absolute;
+  width: 120px;    /* ajustá por flecha */
+  height: auto;
+  pointer-events:none;
+}
+
+/* Posiciones de flechas (tocá estos valores) */
+.arrow-top{ left:50%; top:85px; transform:translateX(-50%); width:50px; }
+.arrow-left{ left:180px; top:190px; width:90px; }
+.point-left{ left:-30px; top:450px; width:40px; }
+.arrow-right{ right:240px; top:350px; width:100px; }
+.arrow-bottom{ left:48%; bottom:-70px; width:40px; }
+.line-right{ right:30px; top:150px; width:190px; }
+
+.projects{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:80px 0;
+}
+
+.project{
+  position:relative;
+  width:600px;
+}
+
+.project img{
+  width:100%;
+  display:block;
+}
+
+/* Imagen hover encima */
+.hover-img{
+  position:absolute;
+  top:0;
+  left:0;
+  opacity:0;
+  transition:opacity 0.4s ease;
+}
+
+.hover2-img{
+  position:absolute;
+  top:0;
+  left:0;
+  opacity:0;
+  transition:opacity 0.4s ease;
+}
+
+/* Cuando paso el mouse */
+.project:hover .hover-img{
+  opacity:1;
+}
+.project:hover .hover2-img{
+  opacity:1;
+}
+footer{
+  border-top:2px solid black;
+  padding:30px 0;
+  background:#FCFDF7;
+}
+
+.footer-content{
+  display:flex;
+  justify-content:center;
+  gap:180px;
+}
+
+.footer-item{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  font-family:'Shadows Into Light Two', cursive;
+  font-size:20px;
+}
+
+.footer-item img{
+  width:25px;   /* ajustá tamaño */
+  height:auto;
+}
+
+.footer-item p{
+  margin:0;
+}
+
+.grow-hero{
+  text-align:center;
+  padding:80px 20px 100px; 
+  background:#FCFDF7;
+}
+
+.grow-hero h1{
+  font-family:'Shadows Into Light Two', cursive;
+  font-size:26px;
+  font-weight:normal;
+  margin:30px 0;
+}
+
+.hero-star{
+  position:absolute;
+  left:390px;   
+  top:150px;
+  width:40px;
+}
+
+.hero-line{
+  position:absolute;
+  right:420px;   
+  width:220px;
+}
+
+.grow-branding{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  padding:0 0 40px 0;
+  background:#FCFDF7;
+}
+
+.grow-branding img{
+  width: 40%;
+  max-width: 500px;
+  height: auto;
+}
+
+.grow-mockup{
+  position:relative;
+  padding:0 0 40px 0;
+  text-align:center;
+}
+
+.mockup-video{
+  width:80%;
+  max-width:1058px;
+  height:auto;
+  display:block;
+  margin:0 auto;
+}
+
+.mockup-text{
+  position:absolute;
+  top:120px;
+  left:180px;
+  font-family:'Shadows Into Light Two', cursive;
+  font-size:22px;
+  line-height:1.3;
+  margin:0;
+}
+
+.grow-imgs{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  padding:0 0 40px 0;
+  background:#FCFDF7;
+}
+
+.grow-imgs img{
+  width: 40%;
+  max-width: 500px;
+  height: auto;
+}
+.grow-colors{
+  text-align:center;
+  
+  background:#FCFDF7;
+}
+
+.grow-colors h2{
+  font-family:'Shadows Into Light Two', cursive;
+  font-size:22px;
+  font-weight:normal;
+  margin-bottom:40px;
+}
+
+.grow-colors img{
+  width:70%;
+  max-width:1200px;
+  height:auto;
+  padding:0 0 40px 0;
+  display:block;
+  margin:0 auto;
+}
+
+.grow-app{
+  position:relative;
+  padding:0 0 40px 0;
+  text-align:center;
+  background:#FCFDF7;
+}
+
+.grow-app img{
+  width:70%;
+  max-width:1400px;
+  height:auto;
+  display:block;
+  margin:0 auto;
+}
+
+.app-text{
+  position:absolute;
+  top:140px;
+  right:260px;
+  font-family:'Shadows Into Light Two', cursive;
+  font-size:20px;
+  line-height:1.3;
+  text-align:left;
+  margin:0;
+}
+
+.ultimo{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  padding:0 0 40px 0;
+  background:#FCFDF7;
+}
+
+.ultimo img{
+  width: 40%;
+  max-width: 500px;
+  height: auto;
+}
+.figma-title{
+  font-family:'Shadows Into Light Two', cursive;
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+.figma-full{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:0 0 40px 0;
+  background:#FCFDF7;
+}
+
+.figma-full iframe{
+  width:700px;      /* tamaño fijo más controlado */
+  height:700px;     /* ajustá según proporción */
+  border:0;
+}
+
+.project-link{
+  background:#FCFDF7;
+  padding:0 0 40px 0;
+}
+
+.project-link .inner{
+  background:#000;
+  max-width:1055px;
+  margin:0 auto;
+  padding:80px 0;
+  text-align:center;
+}
+
+/* IMPORTANTE: display inline-block */
+.project-btn{
+  font-family:'Shadows Into Light Two', cursive;
+  font-size:20px;
+  color:white;
+  text-decoration:none;
+  position:relative;
+  display:inline-block;
+}
+
+/* línea animada */
+.project-btn::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-8px;
+  width:0;
+  height:2px;
+  background:white;
+  transition:width 0.3s ease;
+}
+
+.project-btn:hover::after{
+  width:100%;
+}
+
+
+
+
+
+
